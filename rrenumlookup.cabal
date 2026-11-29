@@ -1,0 +1,19 @@
+cabal-version: 2.4
+name:          rrenumlookup
+version:       1.0.0
+
+executable rrenumlookup
+  main-is:          RREnumLookup.hs
+  build-depends:    base       >= 4.14
+                  , array
+                  , containers
+                  , time
+                  , directory
+                  , filepath
+                  , bytestring
+                  , aeson
+                  , parallel
+                  , deepseq
+                  , mtl
+  ghc-options:      -O2 -threaded -rtsopts
+  default-language: Haskell2010
