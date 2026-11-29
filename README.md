@@ -18,7 +18,7 @@ The following files are located **in the repository root** (there is no `scripts
 | [`RESULTS.md`](RESULTS.md) | Benchmark-data description and interpretation |
 | [`SUMMARY_N2_N9.csv`](SUMMARY_N2_N9.csv) | Per-size/per-mode summary statistics |
 | [`VERIFIED_RUNS.csv`](VERIFIED_RUNS.csv) | Individual verified run summary |
-| [`GitHub_R3_3_Verified_Results.zip`](GitHub_R3_3_Verified_Results.zip) | Archive of the 72 verified n=2–9 runs |
+| [`RoundRobin_Enumeration_Benchmark_Results.zip`](RoundRobin_Enumeration_Benchmark_Results.zip) | Archive of the 72 verified n=2–9 runs |
 | `LICENSE` | MIT software license |
 
 ## Implemented modes
